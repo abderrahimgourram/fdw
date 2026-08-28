@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Marhey", sans-serif;
+  --font-body: "Tajawal", sans-serif;
+  
+  --color-cute-pink: #ffd6e0;
+  --color-cute-pink-dark: #ffb6c1;
+  --color-cute-lavender: #e0c3fc;
+  --color-cute-blue: #c1e3ff;
+  --color-cute-yellow: #fff3b0;
+  --color-cute-mint: #b9fbc0;
+  --color-cute-cream: #fffdf9;
+  --color-cute-text: #5c4d4d;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cute-cream);
+  color: var(--color-cute-text);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.scrapbook-shadow {
+  box-shadow: 2px 4px 12px rgba(92, 77, 77, 0.08);
+}
+
+.bg-cute-dots {
+  background-image: radial-gradient(var(--color-cute-pink-dark) 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.15;
+}
+
+.tape-effect {
+  background-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05), inset 0 0 4px rgba(255,255,255,0.5);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
